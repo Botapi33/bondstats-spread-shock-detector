@@ -1,6 +1,11 @@
 {
   "entries": [
     {
+      "timestamp": "2026-12-06T03:53:57+00:00",
+      "shock_score": 18.69,
+      "level": "normal"
+    },
+    {
       "timestamp": "2026-12-05T22:16:01+00:00",
       "shock_score": 18.69,
       "level": "normal"
@@ -493,11 +498,6 @@
     {
       "timestamp": "2026-11-03T16:09:59+00:00",
       "shock_score": 19.72,
-      "level": "normal"
-    },
-    {
-      "timestamp": "2026-11-03T07:52:24+00:00",
-      "shock_score": 19.44,
       "level": "normal"
     }
   ]
