@@ -1,60 +1,52 @@
 {
-  "updated_at": "2026-12-15T16:42:40+00:00",
-  "source_updated_at": "2026-12-15",
-  "shock_score": 18.54,
+  "updated_at": "2026-12-16T07:59:58+00:00",
+  "source_updated_at": "2026-12-16",
+  "shock_score": 18.73,
   "level": "normal",
   "description": "Bond markets are moving within a relatively normal cross-country dispersion range.",
   "top_movers": [
     {
-      "country": "India",
-      "change": 0.32,
-      "spread_vs_us": 2.5
-    },
-    {
       "country": "Italy",
       "change": 0.32,
-      "spread_vs_us": -0.2
-    },
-    {
-      "country": "Belgium",
-      "change": 0.26,
-      "spread_vs_us": -0.5
+      "spread_vs_us": -0.18
     },
     {
       "country": "South Korea",
-      "change": -0.24,
-      "spread_vs_us": -0.67
+      "change": -0.31,
+      "spread_vs_us": -0.96
+    },
+    {
+      "country": "Australia",
+      "change": -0.27,
+      "spread_vs_us": 0.13
+    },
+    {
+      "country": "New Zealand",
+      "change": -0.23,
+      "spread_vs_us": -0.08
     },
     {
       "country": "Greece",
-      "change": 0.18,
-      "spread_vs_us": -0.47
-    },
-    {
-      "country": "Israel",
-      "change": 0.17,
-      "spread_vs_us": -0.63
-    },
-    {
-      "country": "Slovakia",
-      "change": 0.15,
-      "spread_vs_us": -0.57
+      "change": -0.22,
+      "spread_vs_us": -0.67
     },
     {
       "country": "Spain",
-      "change": 0.14,
-      "spread_vs_us": -0.81
+      "change": -0.18,
+      "spread_vs_us": -0.97
+    },
+    {
+      "country": "Portugal",
+      "change": -0.18,
+      "spread_vs_us": -1.12
+    },
+    {
+      "country": "South Africa",
+      "change": -0.18,
+      "spread_vs_us": 3.9
     }
   ],
   "alerts": [
-    {
-      "title": "Large country move",
-      "message": "India is showing an unusually large recent yield move.",
-      "country": "India",
-      "value": 0.32,
-      "unit": " pp",
-      "level": "stress"
-    },
     {
       "title": "Large country move",
       "message": "Italy is showing an unusually large recent yield move.",
@@ -64,10 +56,18 @@
       "level": "stress"
     },
     {
+      "title": "Large country move",
+      "message": "South Korea is showing an unusually large recent yield move.",
+      "country": "South Korea",
+      "value": -0.31,
+      "unit": " pp",
+      "level": "stress"
+    },
+    {
       "title": "Wide positive spread",
       "message": "Mexico is trading far above the US benchmark.",
       "country": "Mexico",
-      "value": 4.37,
+      "value": 4.42,
       "unit": " pp",
       "level": "stress"
     },
@@ -75,7 +75,7 @@
       "title": "Deep negative spread",
       "message": "Switzerland is trading well below the US benchmark.",
       "country": "Switzerland",
-      "value": -4.37,
+      "value": -4.28,
       "unit": " pp",
       "level": "elevated"
     }
