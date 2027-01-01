@@ -1,49 +1,49 @@
 {
-  "updated_at": "2027-01-01T08:08:35+00:00",
-  "source_updated_at": "2026-12-31",
-  "shock_score": 18.41,
+  "updated_at": "2027-01-01T16:36:41+00:00",
+  "source_updated_at": "2027-01-01",
+  "shock_score": 18.37,
   "level": "normal",
   "description": "Bond markets are moving within a relatively normal cross-country dispersion range.",
   "top_movers": [
     {
       "country": "Italy",
       "change": 0.32,
-      "spread_vs_us": -0.39
+      "spread_vs_us": -0.38
     },
     {
       "country": "South Korea",
       "change": -0.31,
-      "spread_vs_us": -1.17
+      "spread_vs_us": -1.16
     },
     {
       "country": "Australia",
       "change": -0.27,
-      "spread_vs_us": -0.08
+      "spread_vs_us": -0.07
     },
     {
       "country": "New Zealand",
       "change": -0.23,
-      "spread_vs_us": -0.29
+      "spread_vs_us": -0.28
     },
     {
       "country": "Greece",
       "change": -0.22,
-      "spread_vs_us": -0.88
+      "spread_vs_us": -0.87
     },
     {
       "country": "Spain",
       "change": -0.18,
-      "spread_vs_us": -1.18
+      "spread_vs_us": -1.17
     },
     {
       "country": "Portugal",
       "change": -0.18,
-      "spread_vs_us": -1.33
+      "spread_vs_us": -1.32
     },
     {
       "country": "South Africa",
       "change": -0.18,
-      "spread_vs_us": 3.69
+      "spread_vs_us": 3.7
     }
   ],
   "alerts": [
@@ -67,7 +67,7 @@
       "title": "Wide positive spread",
       "message": "Mexico is trading far above the US benchmark.",
       "country": "Mexico",
-      "value": 4.21,
+      "value": 4.22,
       "unit": " pp",
       "level": "stress"
     },
@@ -75,7 +75,7 @@
       "title": "Deep negative spread",
       "message": "Switzerland is trading well below the US benchmark.",
       "country": "Switzerland",
-      "value": -4.49,
+      "value": -4.48,
       "unit": " pp",
       "level": "elevated"
     }
